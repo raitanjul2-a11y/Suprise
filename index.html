@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f3">
+<title>Happy Birthday, Bestie! 🎂</title>
+<style>
+:root{--pink:#ff6688;--deep:#e94e75;--pale:#fff0f3;--ink:#49343b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--ink);font-family:"Trebuchet MS",system-ui,sans-serif;background-color:var(--pale);background-image:linear-gradient(#ffffff91 1px,transparent 1px),linear-gradient(90deg,#ffffff91 1px,transparent 1px);background-size:28px 28px}
+.page{width:min(920px,calc(100% - 28px));margin:auto;padding:38px 0 55px}
+.garland{position:fixed;top:0;left:0;width:100%;display:flex;justify-content:space-around;pointer-events:none;z-index:3}
+.flag{width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:26px solid #ff8ca4;filter:drop-shadow(0 2px 1px #d65d79)}
+.flag:nth-child(2n){border-top-color:#ffd36e}.flag:nth-child(3n){border-top-color:#a9d8ce}
+header{text-align:center;padding:30px 10px 8px}
+.eyebrow{display:inline-block;background:#fff;border:2px solid #f8a1b3;border-radius:999px;padding:7px 16px;font-size:.82rem;font-weight:900;letter-spacing:.08em;color:#d84e70}
+h1{margin:16px 0 0;line-height:.96;font-weight:1000;letter-spacing:-2px;font-size:clamp(3rem,11vw,6.5rem);color:#fff;-webkit-text-stroke:2px var(--ink);text-shadow:4px 5px 0 var(--pink)}
+h1 span{display:block;color:#ff6c89;text-shadow:4px 5px 0 #fff}
+.subtitle{margin:18px auto 0;max-width:570px;font-size:1.08rem;line-height:1.6}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:22px;margin:30px auto}
+.card{background:#ffffffdf;border:3px solid var(--ink);border-radius:28px;box-shadow:7px 8px 0 #ff9eb2}
+.message{padding:clamp(22px,5vw,38px)}
+.message h2{margin:0 0 12px;font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.1}
+.name{color:var(--deep)}
+.message p{line-height:1.8;margin:0 0 18px}
+.tag{display:inline-block;background:#ff7895;border:2px solid var(--ink);border-radius:999px;padding:8px 23px;font-weight:900;transform:rotate(-2deg)}
+.bear-card{min-height:310px;display:grid;place-items:center;position:relative;overflow:hidden;padding:22px}
+.balloon{position:absolute;width:52px;height:66px;border-radius:50%;background:#ff8fa8;border:2px solid var(--ink);top:20px;left:20px;animation:float 3.5s ease-in-out infinite}
+.balloon:after{content:"";position:absolute;height:48px;width:1px;background:var(--ink);top:64px;left:25px}
+.balloon.two{left:auto;right:20px;top:54px;background:#ffd16e;animation-delay:.8s}
+.bear{font-size:clamp(8rem,25vw,12rem);line-height:1;filter:drop-shadow(4px 5px 0 #f7a5b6);animation:bob 2.5s ease-in-out infinite;z-index:1}
+.bear-caption{position:absolute;bottom:18px;background:#ff7895;border:2px solid var(--ink);border-radius:999px;padding:7px 24px;font-weight:900;z-index:2}
+.center{text-align:center}
+button{border:3px solid var(--ink);background:var(--pink);color:#38232a;border-radius:999px;padding:14px 25px;font:inherit;font-weight:1000;font-size:1rem;cursor:pointer;box-shadow:0 6px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+button:active{transform:translateY(5px);box-shadow:0 1px 0 var(--ink)}
+button.secondary{background:#fff;margin-left:10px}
+.surprise{display:none;max-width:680px;margin:30px auto 0;padding:26px;background:#fff;border:3px dashed #ff7895;border-radius:24px;text-align:center;animation:pop .45s ease both}
+.surprise.show{display:block}.surprise h2{color:var(--deep);font-size:2rem;margin:0 0 10px}.surprise p{line-height:1.85}
+.footer{text-align:center;margin-top:42px;font-size:.9rem;opacity:.8}
+.heart{position:fixed;bottom:-35px;pointer-events:none;z-index:5;animation:rise 5s linear forwards}
+@keyframes float{50%{transform:translateY(-15px) rotate(5deg)}}
+@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}
+@media(max-width:650px){.hero{grid-template-columns:1fr}.bear-card{min-height:270px}.message{text-align:center}button.secondary{margin:16px 0 0}h1{letter-spacing:-1px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="garland" aria-hidden="true"><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i></div>
+<main class="page">
+<header>
+  <div class="eyebrow">A LITTLE SURPRISE JUST FOR YOU ✨</div>
+  <h1>Happy <span>Birthday!</span></h1>
+  <p class="subtitle">Today is all about celebrating an amazing friend. Hope your day is full of smiles, sweet moments and lovely surprises! 💗</p>
+</header>
+<section class="hero">
+  <article class="card message">
+    <h2>To my <span class="name" id="friendName">Bestie</span> 💕</h2>
+    <p>Wishing you a day as wonderful, bright and special as you are. Thank you for being such an awesome friend. Keep shining, keep smiling, and never stop being you!</p>
+    <span class="tag">⭐ Best Friend ⭐</span>
+  </article>
+  <div class="card bear-card" aria-label="Cute teddy bear birthday illustration">
+    <span class="balloon"></span><span class="balloon two"></span>
+    <div class="bear" aria-hidden="true">🧸</div>
+    <div class="bear-caption">A hug for you! 💗</div>
+  </div>
+</section>
+<div class="center">
+  <button id="surpriseBtn">🎁 Open your surprise</button>
+  <button class="secondary" id="heartsBtn">💖 More hearts</button>
+</div>
+<section class="surprise" id="surprise" aria-live="polite">
+  <h2>Surprise!!! 🎉</h2>
+  <p>Dear friend, may this new year of your life bring you happiness, good health, exciting adventures and dreams coming true. You deserve all the good things in the world. Have the best birthday ever! 🥳🎂💝</p>
+  <div style="font-size:2rem">🎈 🎂 🎁 🌷 💖</div>
+</section>
+<footer class="footer">Made with love, just for you. Happy Birthday! 💗</footer>
+</main>
+<script>
+const surprise = document.getElementById('surprise');
+function makeHearts(amount=18){
+  const icons=['💗','💖','💕','💝','✨','🌸'];
+  for(let i=0;i<amount;i++){
+    const heart=document.createElement('span');
+    heart.className='heart';
+    heart.textContent=icons[Math.floor(Math.random()*icons.length)];
+    heart.style.left=(Math.random()*100)+'vw';
+    heart.style.fontSize=(18+Math.random()*22)+'px';
+    heart.style.animationDuration=(3.5+Math.random()*3)+'s';
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),7000);
+  }
+}
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+  surprise.classList.add('show');
+  surprise.scrollIntoView({behavior:'smooth',block:'center'});
+  makeHearts(32);
+});
+document.getElementById('heartsBtn').addEventListener('click',()=>makeHearts(28));
+</script>
+</body>
+</html>
